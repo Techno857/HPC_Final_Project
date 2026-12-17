@@ -1,0 +1,43 @@
+===== SEQUENTIAL VALIDATION =====
+PASS fnv: a4df70377a45399e56240c4d2d4bd0cad0c5af323ab417347aea81cd6894396a
+PASS pbkdf2: 81ac9d92e6b0fa0f5d913e146f76f1d61c8d8287017da7688eacc6d25a8b2885
+===== OPENMP VALIDATION =====
+
+===== FNV =====
+PASS fnv:  1 threads
+PASS fnv:  2 threads
+PASS fnv:  4 threads
+PASS fnv:  8 threads
+PASS fnv: 16 threads
+PASS fnv: 28 threads
+
+===== PBKDF2 =====
+PASS pbkdf2:  1 threads
+PASS pbkdf2:  2 threads
+PASS pbkdf2:  4 threads
+PASS pbkdf2:  8 threads
+PASS pbkdf2: 16 threads
+PASS pbkdf2: 28 threads
+
+All OpenMP validation tests passed.
+===== CUDA VALIDATION =====
+PASS: records=    257, block=128, mode=e2e
+PASS: records=    257, block=128, mode=kernel
+PASS: records=    257, block=256, mode=e2e
+PASS: records=    257, block=256, mode=kernel
+PASS: records=    257, block=512, mode=e2e
+PASS: records=    257, block=512, mode=kernel
+PASS: records= 100003, block=128, mode=e2e
+PASS: records= 100003, block=128, mode=kernel
+PASS: records= 100003, block=256, mode=e2e
+PASS: records= 100003, block=256, mode=kernel
+PASS: records= 100003, block=512, mode=e2e
+PASS: records= 100003, block=512, mode=kernel
+PASS: records=1000000, block=128, mode=e2e
+PASS: records=1000000, block=128, mode=kernel
+PASS: records=1000000, block=256, mode=e2e
+PASS: records=1000000, block=256, mode=kernel
+PASS: records=1000000, block=512, mode=e2e
+PASS: records=1000000, block=512, mode=kernel
+
+All CUDA validation tests passed.
